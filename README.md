@@ -92,3 +92,8 @@ python scripts/mc_limbs.py 0.0125 30000
 ### Run time
 
 All seven figures take about 5 minutes and need about 10 GB of RAM. `verify.py` takes about half a minute and `mc_limbs.py` about 20 seconds with the default settings. For quicker, smaller figures, lower the `dpi` values and the grid sizes passed to `basin_image` and `limb_image` in `make_figures.py`.
+
+
+### Author 
+
+Sayantan Chakraborty
